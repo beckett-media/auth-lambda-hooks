@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "serverless": "^3.22.0",
-    "serverless-python-requirements": "^5.4.0"
+    "serverless": "^4.23.0",
+    "serverless-python-requirements": "^6.1.2"
   }
 }
